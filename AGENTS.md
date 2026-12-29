@@ -202,3 +202,8 @@ Standing rules from the owner. Add new ones here with the date and the reason.
 - 2026-11-08: The remaining spec verifications run as one subagent per spec, sequentially, from a main
   session that revises the skill after the first spec of each new type (unit-test only, reports,
   exports, external services). Reason: the skill is stable for forms and lists.
+- 2026-12-29: Attachments of issues, pull requests, and comments should contain only test data. You may
+  open the ones your task needs. If one looks like it contains real patient data, stop, do not copy or
+  describe its contents anywhere, open no further attachments of that ticket, and tell the owner which
+  ticket it is. Reason: this repository and its issues are public, and patient data is sensitive
+  (Principle IV).
